@@ -22,8 +22,3 @@ variable "function_app_extra_tags" {
   default     = {}
 }
 
-variable "storage_account_extra_tags" {
-  description = "Extra tags to add to Storage Account."
-  type        = map(string)
-  default     = {}
-}
