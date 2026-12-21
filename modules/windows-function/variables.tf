@@ -14,12 +14,6 @@ variable "location" {
   default     = "norwayeast"
 }
 
-variable "location_short" {
-  description = "Short string for Azure location."
-  type        = string
-  default     = "ne1"
-}
-
 variable "unique" {
   description = "Unique string to ensure uniqueness of resources."
   type        = string
